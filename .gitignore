@@ -1,0 +1,3 @@
+﻿# Ignore generated local triage reports containing sensitive host info
+*TriageReport_*.txt
+*.log
