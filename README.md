@@ -1,15 +1,15 @@
 ﻿# 🛡️ SOC Analyst Playbook & Incident Response Automation
 
-A practical, dual-OS Security Operations Center (SOC) playbook and automation script repository aligned with the **NIST Cybersecurity Framework (CSF)**, **NIST SP 800-61 (Incident Response)**, and the **Google Cybersecurity Professional Certificate (Coursera)**.
+A practical, dual-OS Security Operations Center (SOC) playbook and automation script repository aligned with the **NIST Cybersecurity Framework (CSF)**, **NIST SP 800-61 (Incident Response)**, and **MITRE ATT&CK** defensive operations.
 
 ## 📂 Repository Structure (โครงสร้างคลังความรู้และสคริปต์)
 
-| Directory | Focus Area | Coursera Alignment |
+| Directory | Focus Area | SOC Operational Function |
 | :--- | :--- | :--- |
-| **`01-Windows-PowerShell/`** | Windows endpoint triage, persistence hunting, event log analysis, and firewall containment scripts (`.ps1`). | Courses 2, 3, 5, 6 (Enterprise Windows Defense) |
-| **`02-Linux-Bash/`** | Linux command-line triage, permissions audit, network inspection, and log parsing cheat sheet (`.md`). | Course 4: *Tools of the Trade: Linux and SQL* |
-| **`03-SQL-Log-Queries/`** | Structured SQL queries for filtering security logs, failed logins, and network anomalies. | Course 4: *Tools of the Trade: Linux and SQL* |
-| **`04-Python-Automation/`** | Python scripts for automated log parsing, IOC extraction, and API threat intelligence lookups. | Course 7: *Automate Cybersecurity Tasks with Python* |
+| **`01-Windows-PowerShell/`** | Windows endpoint triage, persistence hunting, event log analysis, and firewall containment scripts (`.ps1`). | Endpoint Detection & Response (EDR) / Host Forensics |
+| **`02-Linux-Bash/`** | Linux command-line triage, permissions audit, network inspection, and log parsing cheat sheet (`.md`). | Server Hardening & Linux Incident Triage |
+| **`03-SQL-Log-Queries/`** | Structured SQL queries for filtering security logs, failed logins, and network anomalies. | SIEM Log Investigation & Threat Hunting |
+| **`04-Python-Automation/`** | Python scripts for automated log parsing, IOC extraction, and API threat intelligence lookups. | Security Orchestration & Automation (SOAR) |
 
 ## 🎯 Incident Response Methodology (PICERL Framework)
 All commands and scripts in this playbook follow standard SOC operational phases:
